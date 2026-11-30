@@ -1,5 +1,5 @@
 # CC Study Privacy Policy
-Updated November 28, 2026
+Updated November 30, 2026
 
 Contact: joesephmendoza4@gmail.com
 
@@ -17,17 +17,18 @@ and explanations are not included in narration. The app does not use a
 microphone or record your voice.
 
 ## Optional online quiz and other websites
-Offline practice does not require an internet connection. If you choose the
-official online quiz, the app opens ISC2's live website inside a WebView. ISC2
-and providers embedded on its website receive normal web requests, including
-your IP address and browser/device information, and may use cookies or local
-storage or process information you enter. Their own privacy policies apply.
-CC Study does not operate or control that website, inject tracking code, read
-its form entries or import its questions, answers or scores into your study
-records. An Open in browser option is also available.
+CC Study does not request internet access and does not load websites inside
+the app. If you choose the official online quiz or a source link, CC Study
+opens a fixed public HTTPS address in your browser. It sends no study records,
+selected answers, progress, device identifiers or other personal data with
+that link.
 
-Other source links open your browser when you choose them. Those websites are
-independent of CC Study and have their own privacy practices.
+Your browser connects to the independent website using its own network access.
+The website and its providers may receive your IP address and browser/device
+information, use cookies or local storage, or process information you enter.
+Their own privacy policies apply. CC Study does not operate or control these
+websites, read browser/form entries or import quiz questions, answers or scores.
+Offline practice and question narration do not require an internet connection.
 
 ## Support messages
 If you email the support address, your email provider and the support mailbox
@@ -38,9 +39,9 @@ same contact address to ask about or request deletion of a support message.
 ## Deleting local data
 Practice records remain on your device until you clear the app's storage in
 Android Settings or uninstall it. These actions remove saved study progress.
-The app does not have a server account to delete. Clearing app storage also
-removes its local WebView data; information submitted to an independent website
-is subject to that website's own deletion process.
+The app does not have a server account to delete. Your browser's data is managed
+separately in that browser. Information submitted to an independent website is
+subject to that website's own deletion process.
 
 ## Changes and contact
 Updates to this policy will be included with the app and its published policy.
